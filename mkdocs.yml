@@ -17,6 +17,8 @@ theme:
     - search.highlight
     - content.action.edit
     - content.action.view
+    - content.tabs.link
+    - content.code.copy
 
 plugins:
   - search
@@ -28,6 +30,9 @@ markdown_extensions:
   - md_in_html
   - pymdownx.details
   - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.keys
   - pymdownx.snippets:
       auto_append:
         - includes/abbreviations.md
