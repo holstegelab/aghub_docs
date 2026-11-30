@@ -61,7 +61,7 @@ emails.
 
     Synchronization from SRAM to the AGHub account system can take about
     20 minutes. If you still cannot continue after one hour, contact an
-    AGHub administrator.
+    [AGHub administrator](index.md#getting-help).
 
 ## Step 2: Set Your AGHub Password
 
@@ -326,9 +326,9 @@ The script sets up:
 
 | Problem | Fix |
 | --- | --- |
-| Password setup link expired | Ask an AGHub administrator or SURF support for a new SURFcua update link. |
+| Password setup link expired | Ask an [AGHub administrator](index.md#getting-help) or SURF support for a new SURFcua update link. |
 | Authenticator code is rejected | Wait for the next code and try again. Check that your phone or computer clock is set automatically. |
-| SSH login still fails after upload | Wait for synchronization. Confirm you uploaded the public key, not the private key. If it still fails after ~1 hour, contact an AGHub administrator. |
+| SSH login still fails after upload | Wait for synchronization. Confirm you uploaded the public key, not the private key. If it still fails after ~1 hour, contact an [AGHub administrator](index.md#getting-help). |
 | `Permission denied (publickey)` | The key on your computer does not match the uploaded key, or synchronization is not finished. In PuTTY, check that the `.ppk` file is selected under **Connection → SSH → Auth → Credentials**. |
 | Windows: `ssh` is not recognized | Install the **OpenSSH Client** optional feature (see Step 4a), or use PuTTY. |
 | PuTTY: `No supported authentication methods available` | No private key was selected, or the session was not saved with it. Load the saved session, select the `.ppk` file again, click **Save**, then **Open**. |

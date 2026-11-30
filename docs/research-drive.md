@@ -20,9 +20,38 @@ The recommended workflow is:
 
 ??? info "Install rclone on your local computer"
 
-    Install `rclone` from the official [rclone downloads](https://rclone.org/downloads/)
-    or [rclone installation instructions](https://rclone.org/install/). Package
-    manager versions can be old, so the upstream installer is usually safer.
+    `rclone` is already installed on AGHub. On your own computer:
+
+    === "Windows (PowerShell)"
+
+        1. Click **Start**, type `PowerShell`, and open **Windows PowerShell**
+           (or **Terminal**).
+        2. Install rclone with the Windows package manager:
+
+            ```powershell
+            winget install Rclone.Rclone
+            ```
+
+        3. Close PowerShell, open a new window, and check that it works:
+
+            ```powershell
+            rclone version
+            ```
+
+        If `winget` is not available or not allowed on your computer,
+        download the Windows zip from [rclone downloads](https://rclone.org/downloads/),
+        extract it, and run `rclone.exe` from that folder (for example
+        `cd $HOME\Downloads\rclone-v1.xx-windows-amd64` followed by
+        `.\rclone version`).
+
+        All `rclone` commands on this page are typed in PowerShell on Windows.
+
+    === "macOS / Linux"
+
+        Install `rclone` from the official [rclone downloads](https://rclone.org/downloads/)
+        or [rclone installation instructions](https://rclone.org/install/). Package
+        manager versions can be old, so the upstream installer is usually safer.
+        On macOS, `brew install rclone` also works.
 
 ## Step 1: Activate Your Research Drive Account
 
@@ -162,6 +191,19 @@ rclone copy RD:your_folder_name/input ~/input
 
 `rclone copy` transfers new or changed files and does not delete files from
 the destination.
+
+??? tip "Local paths on Windows"
+
+    On Windows, use Windows paths for local files and keep `/` in the
+    Research Drive part. Put paths with spaces in quotes:
+
+    ```powershell
+    rclone copy C:\Users\jdoe\Documents\data RD:your_folder_name/data
+    rclone copy "C:\Users\jdoe\My results" "RD:your_folder_name/My results"
+    rclone copy RD:your_folder_name/results $HOME\Downloads\results
+    ```
+
+    `$HOME` is your Windows user folder (for example `C:\Users\jdoe`).
 
 ??? warning "Sync and check commands"
 
