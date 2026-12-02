@@ -31,6 +31,9 @@ You need:
 SRAM manages whether your identity is a member of the AGHub collaboration.
 
 1. Open the AGHub collaboration invitation email and accept the invitation.
+
+    ![SRAM invitation page with the Login to accept the invite button](images/invite_accept.png)
+
 2. Click **Login** and search for your identity provider.
 3. Choose one login route:
     - **Preferred:** your institutional account, using the same institute email address that received the invitation.
@@ -48,9 +51,13 @@ SRAM manages whether your identity is a member of the AGHub collaboration.
     [SRAM service provider information](https://dashboard.surfconext.nl/apps/8164/saml20_sp/about).
 
     If institutional login cannot be enabled quickly, use EduID as the
-    fallback. Search for `EduID` in the identity provider box. If you do not
-    already have an EduID account, create one first. EduID uses its own
-    app-based 2FA during account setup.
+    fallback. Search for `eduid` in the identity provider box and select
+    **eduID (NL)**. Other eduID services, such as those for Sweden or
+    Switzerland, also appear in the list. If you do not already have an EduID
+    account, create one first. EduID uses its own app-based 2FA during
+    account setup.
+
+    ![Identity provider search for eduid, with eduID (NL) in the list](images/eduid_select.png)
 
 After you join the collaboration, you should receive AGHub/SURFcua onboarding
 emails.
