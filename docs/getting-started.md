@@ -34,7 +34,7 @@ SRAM manages whether your identity is a member of the AGHub collaboration.
 2. Click **Login** and search for your identity provider.
 3. Choose one login route:
     - **Preferred:** your institutional account, using the same institute email address that received the invitation.
-    - **Fallback:** [EduID](https://eduid.nl/en/), if your institute is not available or institutional login cannot be enabled quickly.
+    - **Fallback:** [EduID](https://eduid.nl/), if your institute is not available or institutional login cannot be enabled quickly.
 4. Complete any 2FA step requested by your institute, SRAM, or EduID.
 
 ![Screen showing the institute search box](images/broad_select.png)
